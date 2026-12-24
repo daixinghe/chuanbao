@@ -1,0 +1,2 @@
+- Grafana 30080
+admin/wIlsBAhDI0xKaosJy6f9sZAoGFLJ7P8Lbh0LCFfM
